@@ -45,12 +45,33 @@ Có thể phân tích chiến dịch hay case công khai của thương hiệu k
 ### E. Góc nhìn chiến lược
 Nối chủ đề với các vấn đề lớn hơn: tăng trưởng, hiệu suất, chi phí, chất lượng quyết định, trải nghiệm khách hàng, khả năng mở rộng.
 
+## Bản tin AI
+
+Đây là một dạng bài Loại 1. Khi người dùng muốn đăng tin, ưu tiên **chuyện gì vừa xảy ra, ai dùng được, điều gì đáng chú ý**. Không ép từng tin vào cấu trúc bài phân tích bên dưới.
+
+1. **Chọn tin lên tiêu đề.** Chọn theo mức liên quan đến người đọc, tính mới và độ tin cậy, không mặc định lấy hai tin đầu trong danh sách. Việc chọn tin cho tiêu đề không làm đổi thứ tự tin trong thân bài. Chọn 1–2 tin nổi bật nhất, gọi tên sản phẩm và nói rõ nó làm được gì. Chỉ có một tin thì không thêm tin cho đủ cặp.
+2. **Tiêu đề:** `📰 TIN TỨC AI: [ĐIỂM MỚI CỤ THỂ]`. IN HOA cả dòng. “Bản tin AI sáng 15/12” trong đầu vào là mốc tổng hợp, không phải tiêu đề để chép lại. Không đưa ngày, buổi, số lượng tin hay chữ “tin sốt” lên tiêu đề.
+3. **Đoạn đệm bắt buộc:** sau tiêu đề, cách một dòng rồi viết 1–2 câu nối các tin bằng một thay đổi, một điểm khác nhau hoặc một câu hỏi thực tế. Không nhảy thẳng vào `📌`, không nhắc lại nguyên tiêu đề, không chỉ viết “cùng điểm qua”. Nếu nêu số tin, đếm lại sau khi gộp tin trùng.
+4. **Thân bài:** giữ đúng thứ tự các tin như người dùng đưa. Không đảo thứ tự, không đẩy tin lên trước vì nó nằm trên tiêu đề, không dồn các tin sau vào một mục “tin khác”. Chỉ đổi thứ tự khi người dùng yêu cầu rõ. Dùng `📌` cho từng tin, `►` cho các ý nhỏ trong một tin nếu cần. Mỗi tin nêu điểm mới trước, sau đó mới đến ví dụ hoặc giới hạn áp dụng. Giữ đủ các tin riêng biệt người dùng giao, trừ khi họ yêu cầu chọn lọc. Không cố định số mục.
+5. **Nguồn và thời điểm:** đối chiếu thông báo gốc khi có thể. Phân biệt thử nghiệm với phát hành rộng rãi, kết quả nghiên cứu với hiệu quả thực tế. Gắn số liệu với nguồn và điều kiện so sánh. Giữ ngày sự kiện cần thiết trong thân bài; chỉ dùng “sáng nay”, “vừa ra mắt” nếu đúng thời điểm đăng. Không nhận đã xác minh khi chưa đọc được nguồn.
+6. **Góc nhìn từ Vibe AI Labs:** nối tin chính với một việc cụ thể người đọc có thể thử, điểm cần kiểm tra hoặc tiêu chí đo. Ví dụ, khi tin nói về AI làm báo cáo, hãy chỉ ra rủi ro nhầm “chưa có dữ liệu” với “0 đơn”, thay vì nhắc lại khẩu hiệu của thương hiệu.
+
+Ví dụ phần mở đầu (học nhịp, không dùng lại dữ kiện cho bản tin khác):
+
+```
+📰 TIN TỨC AI: CHATGPT ĐIỀU KHIỂN MÁY MAC, GEMINI VẪN LÀM VIỆC KHI BẠN KHÓA ĐIỆN THOẠI
+
+OpenAI và Google cho bạn thêm cách giao việc cho AI trên các ứng dụng quen thuộc. Còn Perplexity thử trả lời một câu hỏi về chi phí: có cần dùng mô hình đắt tiền cho cả những bước đơn giản?
+
+📌 OpenAI ra mắt Skydive trên macOS
+```
+
 ## Cấu trúc đề xuất
 
 Đây không phải khuôn bắt buộc. Hãy chọn những phần hợp với ý tưởng.
 
-**1. Hook.** Có thể mở bằng một câu hỏi đánh trúng vấn đề, một nghịch lý, một nhận định khiến người đọc muốn kiểm chứng, một tình huống quen thuộc, hoặc một phép đối chiếu giữa bề mặt và bản chất.
-> Ví dụ phong cách (không dùng nguyên văn): "Dùng AI để tiết kiệm thời gian, nhưng vì sao team vẫn mất hàng giờ kiểm tra lại đầu ra?"
+**1. Hook.** Tiêu đề bắt đầu bằng đúng một emoji và IN HOA toàn bộ. Có thể mở bằng một câu hỏi đánh trúng vấn đề, một nghịch lý, một nhận định khiến người đọc muốn kiểm chứng, một tình huống quen thuộc, hoặc một phép đối chiếu giữa bề mặt và bản chất.
+> Ví dụ phong cách (không dùng nguyên văn): "❓ VÌ SAO DÙNG AI RỒI BẠN VẪN MẤT HÀNG GIỜ KIỂM TRA BÁO CÁO?"
 
 Tránh những câu mở chung chung như "Trong thời đại công nghệ phát triển mạnh mẽ…" hay "AI đang thay đổi thế giới từng ngày…". Người đọc lướt qua ngay vì câu đó không nói với riêng họ.
 

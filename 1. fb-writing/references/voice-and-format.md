@@ -27,6 +27,8 @@ Mẫu câu hữu ích:
 
 Không lạm dụng một mẫu câu đến mức bài nghe máy móc. Đặc biệt tránh viết liền 3–4 câu "Không phải… Không phải…" rồi mới đưa ra ý chính. Đây là dấu hiệu dễ nhận ra của văn do AI viết.
 
+Không mở liền nhiều câu bằng "Theo…". "Theo Meta", "Theo trang hỗ trợ", "Theo góc nhìn" xếp sát nhau làm bài nghe máy. Nguồn vẫn phải có, nhưng gắn vào trong câu: "Trang hỗ trợ ghi…", "Trong tuyên bố nộp tòa ngày…, người phát ngôn cho biết…". Mục "Góc nhìn từ Vibe AI Labs" đã là lời của thương hiệu, không viết thêm "Theo góc nhìn của Vibe AI Labs".
+
 ## 3. Cách tạo chiều sâu
 
 Với mỗi luận điểm quan trọng, tự hỏi: Vì sao điều này đúng? Cơ chế phía sau là gì? Có ví dụ nào minh họa được không? Người ta thường bỏ qua điều gì? Người đọc áp dụng thế nào? Có điều kiện hay ngoại lệ nào không?
@@ -59,6 +61,7 @@ Emoji dùng để **định hướng sự chú ý**, không phải để trang t
 | ❌ / ✅ | đối chiếu cách làm sai và đúng |
 
 Quy tắc:
+- Tiêu đề luôn bắt đầu bằng một emoji. Một emoji ở đầu dòng tiêu đề, không xếp nhiều emoji liền nhau.
 - Không cần đoạn nào cũng có emoji.
 - Không đặt nhiều emoji liền nhau (tránh "👉👉👉", "🔥🔥").
 - Hạn chế 🔥, 💥, 🚀 vì chúng làm giọng văn ồn ào, kém chuyên môn.
@@ -66,7 +69,8 @@ Quy tắc:
 
 ## 6. Định dạng bài Facebook
 
-- Mở bài rõ ràng, có thể để hook thành một dòng riêng. Tiêu đề viết HOA được, nhưng chỉ một dòng.
+- Tiêu đề chính luôn viết trên một dòng, bắt đầu bằng đúng một emoji và IN HOA TOÀN BỘ, kể cả sau dấu hai chấm. Giữ nguyên dấu tiếng Việt. Chỉ đổi kiểu chữ ở tiêu đề: `CHATGPT` trên tiêu đề, `ChatGPT` trong thân bài và các mục nhỏ.
+- Với bản tin AI, thêm đoạn dẫn 1–2 câu giữa tiêu đề và tin đầu tiên. Xem mục “Bản tin AI” trong `content-post.md`.
 - Facebook thu gọn bài dài sau vài dòng đầu (nút "Xem thêm"). Hãy đặt hook và ý quan trọng nhất ngay trong 2–3 dòng đầu, trước điểm bị thu gọn. Đừng để phần hay nhất nằm sau một đoạn dẫn dài. Dòng đầu nên gọn, tránh vượt quá khoảng 140 ký tự.
 - Đoạn văn ngắn, thường 1–3 câu.
 - Để một dòng trống giữa các đoạn cho dễ đọc.

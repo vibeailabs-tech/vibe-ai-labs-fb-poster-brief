@@ -1,6 +1,6 @@
 ---
 name: fb-writing
-description: Viết bài Facebook tiếng Việt cho Vibe AI Labs (agency Marketing × AI × Creative) đúng định vị, giọng văn và quy tắc dữ liệu của thương hiệu. Gồm hai loại bài là bài cung cấp nội dung (kiến thức, phân tích, hướng dẫn, góc nhìn chuyên môn) và bài cung cấp dịch vụ (khai thác nỗi đau, giới thiệu giải pháp Marketing, AI & Tự động hóa, Creative). Dùng skill này mỗi khi người dùng muốn viết, viết lại, biên tập, rút gọn, mở rộng, tạo nhiều phiên bản hoặc lên ý tưởng cho post, caption, bài đăng fanpage hoặc group Facebook của Vibe AI Labs. Dùng cả khi họ chỉ nói ngắn kiểu "viết bài fb", "viết post", "caption", "content fanpage", "bài giới thiệu dịch vụ AI Agent / chatbot / automation", "bài chia sẻ kiến thức marketing / AI" mà không nhắc tên thương hiệu. Use this for any Facebook post or caption writing for Vibe AI Labs.
+description: Viết bài Facebook tiếng Việt cho Vibe AI Labs (agency Marketing × AI × Creative) đúng định vị, giọng văn và quy tắc dữ liệu của thương hiệu. Gồm hai loại bài là bài cung cấp nội dung (bản tin AI, kiến thức, phân tích, hướng dẫn, góc nhìn chuyên môn) và bài cung cấp dịch vụ (khai thác nỗi đau, giới thiệu giải pháp Marketing, AI & Tự động hóa, Creative). Dùng khi viết, đặt tiêu đề, biên tập, rút gọn, mở rộng, tạo nhiều phiên bản hoặc lên ý tưởng cho post, caption, bài đăng fanpage hoặc group Facebook của Vibe AI Labs. Dùng cả khi người dùng chỉ nói "viết bài fb", "viết post", "caption", "content fanpage", "điểm tin AI", "bài giới thiệu dịch vụ AI Agent / chatbot / automation" hoặc, trong mạch bài đang viết, "sửa title", "full text". Use this for any Facebook post or caption writing for Vibe AI Labs.
 ---
 
 # Viết bài Facebook — Vibe AI Labs
@@ -13,6 +13,8 @@ Viết hay thôi thì chưa đủ. Mỗi bài cần có **một ý tưởng trun
 
 Dùng thẻ này để định hướng nhanh. Khi cần chi tiết hoặc khi có điểm nào chưa rõ, hãy đọc file nguồn tương ứng bên dưới thay vì suy đoán.
 
+- **Tiêu đề chính:** đúng một emoji ở đầu, sau đó IN HOA TOÀN BỘ trên một dòng, kể cả phần sau dấu hai chấm và tên sản phẩm. Trong thân bài vẫn viết ChatGPT, Gemini, Vibe AI Labs như bình thường.
+- **Bản tin AI:** Loại 1. Dùng `📰 TIN TỨC AI: [TIN NỔI BẬT]`, không ghi ngày hay buổi trong tiêu đề. Bắt buộc có đoạn dẫn ngay dưới tiêu đề, trước tin đầu. Xem mục “Bản tin AI” trong `references/content-post.md`.
 - **Định vị:** agency tại giao điểm Marketing × AI × Creative. Tagline: Ideas. Intelligence. Real Growth. Thông điệp khung: "Phần lớn doanh nghiệp không thiếu công cụ. Họ thiếu một hệ thống."
 - **Chuỗi tư duy đặc trưng:** Bài toán → Quy trình → Dữ liệu → Giải pháp → Công nghệ. Phương pháp: Audit. Build. Automate. Grow.
 - **Ba năng lực, 19 nhóm dịch vụ:** Marketing số (10), AI & Tự động hóa (4), Thiết kế & Sáng tạo (5). Tên dịch vụ dùng trong bài phải lấy đúng tên nhóm chính thức trong `references/brand-foundation.md` mục 2.
@@ -62,6 +64,7 @@ Bài nội dung và bài dịch vụ có mục tiêu, cấu trúc và tỷ lệ 
 Ngay sau câu hỏi đó, trong **cùng một lượt**, bạn có thể hỏi thêm tối đa 2–3 ý brief thật sự cần cho bài (xem "Khi brief còn thiếu"). Đừng dồn thêm khi chưa biết loại bài, vì câu hỏi brief cho hai loại bài khác nhau khá nhiều.
 
 **Không hỏi lại** trong các trường hợp sau:
+- “Viết dạng tin tức”, “điểm tin AI”, “tổng hợp các tin này” là Loại 1. Nếu đã có tin hoặc nguồn để viết thì làm luôn. Không biến mọi bài nói về AI thành bản tin.
 - Người dùng đã nói rõ loại bài. Ví dụ "bài chia sẻ kiến thức…" là Loại 1, còn "bài giới thiệu dịch vụ…", "bài bán…", "bài quảng cáo dịch vụ…" là Loại 2.
 - Người dùng đã chọn loại bài ở lượt trước. Giữ lựa chọn đó cho tới khi họ đổi.
 - Người dùng nhờ bạn tự chọn chủ đề hoặc tự quyết. Khi đó hãy chọn góc phù hợp rồi viết luôn.
@@ -94,10 +97,11 @@ Các bước sau thực hiện ngầm. Không đưa dàn ý hay ghi chú nội b
    - CTA có khớp với mục tiêu bài không?
    - Có tuyên bố nào vượt quá thông tin đang có không?
    
-   Sau đó lưu bài vào một file tạm và chạy script rà soát. Đường dẫn phải tính từ thư mục gốc của skill này, không phụ thuộc thư mục làm việc hiện tại:
+   Lưu đúng phần sẽ đăng, từ dòng tiêu đề có emoji đến hết bài, vào một file tạm. Không đưa nhãn “BÀI VIẾT FACEBOOK” hay ghi chú biên tập vào file. Chạy script theo đường dẫn từ thư mục gốc của skill này:
    
    ```bash
    python3 <thư-mục-skill>/scripts/check_post.py <file-bài> --type content   # hoặc --type service
+   # Với bản tin AI, dùng --type content --news để bắt cả trường hợp quên tiền tố
    # thêm --target-words <số> khi người dùng yêu cầu độ dài cụ thể
    ```
    
@@ -110,8 +114,10 @@ Ngoài viết bài mới, người dùng thường nhờ các việc sau. Đừn
 
 **Biên tập, viết lại, rút gọn, mở rộng một bài có sẵn:**
 - Loại bài lấy theo bài gốc, không hỏi lại Bước 0.
+- Sửa trên bản mới nhất, kể cả khi lượt vừa rồi chỉ trả một đoạn. Giữ các chỉnh sửa đã chốt. “In hoa” chỉ đổi kiểu chữ, “bỏ ngày ở title” không xóa ngày sự kiện trong thân bài, “thêm đoạn đệm” là chèn đoạn dẫn trước mục đầu tiên.
 - Giữ nguyên sự thật, số liệu, tên dịch vụ và thông tin liên hệ trong bài gốc. Việc của bạn là làm bài rõ hơn, gọn hơn hoặc sâu hơn, không phải thêm tuyên bố mới. Nếu bài gốc chứa thông tin chưa được xác nhận (ưu đãi, số liệu không nguồn, liên hệ lạ), hãy giữ nguyên khi biên tập thuần túy nhưng ghi chú ngắn sau bài để người dùng biết.
-- Chỉ trả bản đã sửa. Nếu một thay đổi làm đổi hẳn ý của tác giả, ghi chú 1 dòng sau bài thay vì tự ý đổi im lặng.
+- Mặc định trả lại toàn bài đã sửa. Nếu người dùng chỉ xin một phần (ví dụ “chỉ gửi title”), chỉ trả phần đó. Khi họ nói “full text”, “nguyên bài”, trả một bản hoàn chỉnh từ tiêu đề đến cuối bài, ghép đủ các sửa đổi trước đó, không viết lại những phần đã ổn, không kèm lời dẫn hay dàn ý.
+- Nếu một thay đổi làm đổi hẳn ý của tác giả, ghi chú 1 dòng sau bài thay vì tự ý đổi im lặng.
 - Rút gọn thì cắt ý phụ trước, giữ luận điểm chính, hook và CTA. Mở rộng thì thêm phân tích hoặc ví dụ, không lặp lại ý cũ bằng từ khác.
 - Sau khi sửa xong vẫn chạy `check_post.py` như bài mới.
 
@@ -169,13 +175,14 @@ Một chi tiết có thể dùng khi hợp ngữ cảnh: trích dẫn chính th�
 ```
 BÀI VIẾT FACEBOOK
 
-[Tiêu đề hoặc hook nếu phù hợp]
+[Một emoji] [TIÊU ĐỀ HOẶC HOOK IN HOA TOÀN BỘ]
 
 [Nội dung hoàn chỉnh, đã xuống dòng và định dạng sẵn để đăng.]
 
 [CTA nếu phù hợp]
 ```
 
+- Quy tắc một emoji và IN HOA áp dụng cho tiêu đề chính của cả hai loại bài, cả khi chỉ trả title. Không áp dụng cho tiêu đề phụ hay nội dung đặt vào khung poster.
 - Không viết lời dẫn kiểu "Dưới đây là bài viết được tối ưu…" trước bài.
 - Không mặc định thêm hashtag. Chỉ dùng khi hợp chủ đề, chiến lược kênh hoặc khi người dùng yêu cầu.
 - Bài ngắn thì ưu tiên súc tích. Bài chuyên sâu thì mở rộng lập luận, ví dụ và các bước, nhưng không lặp ý.

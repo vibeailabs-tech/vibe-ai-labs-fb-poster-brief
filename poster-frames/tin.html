@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Khung tin</title>
+  <link rel="stylesheet" href="frame.css">
+</head>
+<!--
+  Khung một tin. Sửa 3 chỗ:
+  1. data-anh  — đường dẫn ảnh
+  2. data-nhan — chữ trên nhãn đen
+  3. h1        — tiêu đề. Xuống dòng bằng <br>. Cụm cần nhấn bọc <span class="hl">
+  Căn ảnh: thêm data-crop="center top" trên body nếu cần.
+-->
+<body class="frame-tin" data-anh="mau/nen.svg" data-nhan="kiến thức AI" data-crop="center center">
+  <div class="stage">
+    <img class="bleed" alt="" data-fill>
+    <article class="card">
+      <div class="photo-wrap">
+        <img class="photo" alt="" data-fill>
+      </div>
+      <p class="badge"></p>
+      <div class="panel">
+        <div class="copy">
+          <h1>
+            OpenAI công bố <span class="hl">mô hình mới</span><br>
+            Khi năng lực thay đổi, doanh nghiệp<br>
+            nên xem việc nào trước
+          </h1>
+        </div>
+        <footer class="foot">
+          <img class="logo" src="../brandkit/01_Logos/SVG/vibe-ai-labs_horizontal_color.svg" alt="Vibe AI Labs">
+        </footer>
+      </div>
+    </article>
+  </div>
+  <script src="frame.js"></script>
+</body>
+</html>

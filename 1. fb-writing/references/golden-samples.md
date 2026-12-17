@@ -11,7 +11,7 @@ Khác với `style-samples.md` (bài của thương hiệu khác, chỉ học ph
 **Tình huống:** chủ shop online làm chatbot xong mà khách vẫn phải chờ nhân viên. Bài phân tích nguyên nhân, có hướng áp dụng, không bán hàng, có điểm kết nối thương hiệu ở cuối.
 
 ```
-Vì sao có chatbot rồi mà khách vẫn phải chờ nhân viên trả lời?
+❓ VÌ SAO CÓ CHATBOT RỒI MÀ KHÁCH VẪN PHẢI CHỜ NHÂN VIÊN TRẢ LỜI?
 
 Nhiều shop lắp chatbot với kỳ vọng khách nhắn lúc nào cũng có người phản hồi ngay. Nhưng thực tế, khách vẫn chờ, vẫn bực, và nhân viên vẫn phải nhảy vào xử lý như chưa từng có chatbot.
 

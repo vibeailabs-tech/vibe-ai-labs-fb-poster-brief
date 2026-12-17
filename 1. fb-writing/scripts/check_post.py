@@ -6,6 +6,7 @@ một cảnh báo có thể hợp lệ (ví dụ số liệu do người dùng c
 
 Cách dùng:
     python3 check_post.py bai_viet.txt [--type content|service] [--target-words 300]
+    python3 check_post.py ban_tin.txt --type content --news
     pbpaste | python3 check_post.py [--type content|service]
 
 Khi sửa thông tin liên hệ chính thức, cập nhật đồng thời:
@@ -80,6 +81,15 @@ WORD_NUMBER_CLAIM = re.compile(
     re.IGNORECASE,
 )
 BARE_DOMAIN = re.compile(r"\b(?:[a-z0-9-]+\.)+(?:com\.vn|com|vn|dev|io|ai|net|org|co)\b", re.IGNORECASE)
+NEWS_PREFIX = "📰 TIN TỨC AI: "
+NEWS_LABEL = re.compile(r"^\W*(?:BẢN TIN|ĐIỂM TIN|TIN TỨC|TIN) AI\b", re.IGNORECASE)
+NEWS_DATELINE = re.compile(
+    r"\b(?:SÁNG|TRƯA|CHIỀU|TỐI|HÔM) NAY\b|\bNGÀY \d{1,2} THÁNG \d{1,2}\b"
+    r"|(?<![\w-])(?!24/7\b)(?:0?[1-9]|[12]\d|3[01])/(?:0?[1-9]|1[0-2])\b"
+    r"|\b(?:0[1-9]|[12]\d|3[01])-(?:0[1-9]|1[0-2])\b",
+    re.IGNORECASE,
+)
+NEWS_ITEM = re.compile(r"^(?:[📌►•▪🔹🔸🌱#*]|[-–—]\s|\d+[.)]\s|\d\ufe0f?\u20e3|https?://)")
 
 
 def is_math_alnum(ch):
@@ -88,6 +98,35 @@ def is_math_alnum(ch):
 
 def is_emoji(ch):
     return unicodedata.category(ch) == "So" or 0x1F000 <= ord(ch) <= 0x1FAFF
+
+
+def count_emojis(text):
+    # Không đếm lặp các phần của emoji ghép, biến thể màu da và cặp ký tự lá cờ.
+    text = re.sub(r"\u200d.|[\U0001F3FB-\U0001F3FF]", "", text)
+    text = re.sub(r"([\U0001F1E6-\U0001F1FF]){2}", r"\1", text)
+    return sum(is_emoji(ch) for ch in text)
+
+
+def check_headline(lines, news):
+    title = lines[0]
+    warnings = []
+    if len(title) > 140:
+        warnings.append(("Dòng đầu quá dài, dễ bị Facebook thu gọn trước khi chạm hook", [f"{len(title)} ký tự"]))
+    if not is_emoji(title[0]):
+        warnings.append(("Tiêu đề chưa bắt đầu bằng emoji", [title[:60]]))
+    elif count_emojis(title) > 1:
+        warnings.append(("Tiêu đề chỉ dùng một emoji ở đầu dòng", [title[:60]]))
+    if not title.isupper():
+        warnings.append(("Tiêu đề phải IN HOA toàn bộ, kể cả sau dấu hai chấm", [title[:80]]))
+
+    if news:
+        if not title.startswith(NEWS_PREFIX) or not title[len(NEWS_PREFIX):].strip():
+            warnings.append(("Tiêu đề bản tin cần có dạng '📰 TIN TỨC AI: [TIN NỔI BẬT]'", [title[:80]]))
+        if NEWS_DATELINE.search(title):
+            warnings.append(("Bỏ ngày, buổi khỏi tiêu đề bản tin; giữ mốc cần thiết trong thân bài", []))
+        if len(lines) < 2 or NEWS_ITEM.match(lines[1]):
+            warnings.append(("Thiếu đoạn dẫn 1–2 câu giữa tiêu đề và tin đầu tiên", []))
+    return warnings
 
 
 def strip_approved_numbers(text):
@@ -102,9 +141,13 @@ def main():
     parser.add_argument("file", nargs="?", help="File bài viết; bỏ trống thì đọc từ stdin.")
     parser.add_argument("--type", choices=["content", "service"], dest="post_type",
                         help="Loại bài để kiểm tra thêm cấu trúc thương hiệu tương ứng.")
+    parser.add_argument("--news", action="store_true",
+                        help="Rà bản tin AI kể cả khi tiêu đề thiếu nhãn TIN TỨC AI.")
     parser.add_argument("--target-words", type=int,
                         help="Độ dài người dùng yêu cầu (số chữ) để đối chiếu, lệch >30%% sẽ cảnh báo.")
     args = parser.parse_args()
+    if args.news and args.post_type == "service":
+        parser.error("--news chỉ áp dụng cho bài nội dung.")
 
     if args.file:
         try:
@@ -168,7 +211,12 @@ def main():
     if hashtags:
         warnings.append(("Có hashtag (chỉ giữ nếu phù hợp / được yêu cầu)", hashtags))
 
-    lines = [l for l in text.splitlines() if l.strip()]
+    lines = [l.strip() for l in text.splitlines() if l.strip()]
+    if len(lines) > 1 and lines[0] == "BÀI VIẾT FACEBOOK":
+        lines = lines[1:]
+    first_line = lines[0]
+    news = args.news or bool(NEWS_LABEL.match(first_line))
+    warnings.extend(check_headline(lines, news))
     caps = [l for l in lines if len(l) > 15 and l.upper() == l and any(c.isalpha() for c in l)]
     if len(caps) > 2:
         warnings.append(("Quá nhiều dòng viết HOA", [c[:50] for c in caps]))
@@ -182,22 +230,18 @@ def main():
         warnings.append(("Không nhắc tới Vibe AI Labs", ["thêm điểm kết nối thương hiệu"]))
 
     if args.post_type == "service":
-        first_line = lines[0] if lines else ""
         if not ("dịch vụ" in first_line.lower() and "vibe ai labs" in first_line.lower()):
             warnings.append(("Tiêu đề Loại 2 chưa đúng dạng 'DỊCH VỤ ... CỦA VIBE AI LABS: ...'", [first_line[:60]]))
         if 0 < brand_mentions < 3:
             warnings.append((f"Bài dịch vụ mới nhắc Vibe AI Labs {brand_mentions} lần (nên ≥3: tiêu đề, phần giải pháp, CTA)", []))
-    if args.post_type == "content" and "góc nhìn từ vibe ai labs" not in text.lower():
+    if (args.post_type == "content" or news) and "góc nhìn từ vibe ai labs" not in text.lower():
         warnings.append(("Bài nội dung chưa có điểm kết nối 'Góc nhìn từ Vibe AI Labs' (nên có, trừ khi người dùng yêu cầu khác)", []))
-
-    if lines and len(lines[0]) > 140:
-        warnings.append(("Dòng đầu quá dài, dễ bị Facebook thu gọn trước khi chạm hook", [f"{len(lines[0])} ký tự"]))
 
     team_hits = re.findall(r"\bteam\b", text, re.IGNORECASE)
     if team_hits:
         warnings.append(("Dùng 'team' thay vì gọi người đọc là 'bạn'", [f"{len(team_hits)} lần"]))
 
-    emoji_count = sum(1 for c in text if is_emoji(c))
+    emoji_count = count_emojis(text)
     words = len(text.split())
     if args.target_words:
         if abs(words - args.target_words) > 0.3 * args.target_words:

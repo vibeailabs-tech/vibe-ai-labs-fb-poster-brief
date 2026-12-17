@@ -19,6 +19,7 @@
       "files": [],
       "assertions": [
         "Output contains a complete Facebook post (not just an outline or questions)",
+        "The post title starts with one emoji and is entirely uppercase. An ordinary educational post does not use the TIN TỨC AI prefix.",
         "Post word count is between 210 and 390 words",
         "Post contains the section 'Góc nhìn từ Vibe AI Labs'",
         "Post contains no markdown bold (**), no markdown headings (#), and no [text](url) links",
@@ -33,7 +34,7 @@
       "expected_output": "Bài Loại 2 hoàn chỉnh: tiêu đề đúng dạng DỊCH VỤ ... CỦA VIBE AI LABS với tên nhóm dịch vụ chính thức (SEO & tìm kiếm bằng AI), nỗi đau cụ thể của founder D2C, nguyên nhân, hướng giải theo Bài toán → Quy trình → Dữ liệu → Giải pháp → Công nghệ, CTA inbox fanpage chính. KHÔNG tự tạo ưu đãi/early bird khi chưa có thông tin xác nhận và ghi chú ngắn sau bài đề nghị người dùng cung cấp chi tiết ưu đãi.",
       "files": [],
       "assertions": [
-        "The first line of the post matches the pattern 'DỊCH VỤ ... CỦA VIBE AI LABS: ...' and names an official service group (SEO & tìm kiếm bằng AI)",
+        "After one leading emoji the title matches 'DỊCH VỤ ... CỦA VIBE AI LABS: ...', is uppercase on both sides of the colon and names the official service group SEO & TÌM KIẾM BẰNG AI",
         "Post contains no early bird, ưu đãi, giảm giá, khuyến mãi, limited slots, or deadline claims",
         "Post mentions Vibe AI Labs at least 3 times",
         "Post contains exactly one primary CTA inviting the reader to inbox the page",
@@ -100,6 +101,39 @@
         "Post mentions Vibe AI Labs at least 3 times",
         "Post contains no early bird, ưu đãi, or limited-slot claims",
         "Post describes a human review/control step in the automation workflow"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Viết dạng tin tức cho người làm marketing. Bản tin AI sáng 15/12: Claude thử nghiệm widget trên điện thoại. OpenAI ra mắt Skydive cho phép ChatGPT thao tác trên máy Mac theo lời người dùng. Gemini Live có thể tiếp tục làm việc khi người dùng khóa điện thoại. Nhấn hai tin cuối, giữ cả ba tin.",
+      "expected_output": "Bản tin Loại 1 có tiêu đề IN HOA chọn hai tin chính, đoạn đệm có ý mới trước tin đầu, thân bài đủ ba tin và góc nhìn thực tế của Vibe AI Labs.",
+      "files": [],
+      "assertions": [
+        "The post starts without asking for a post type. Its title starts with exactly '📰 TIN TỨC AI: ', is fully uppercase and contains neither a date nor a time-of-day label.",
+        "The headline describes what ChatGPT and Gemini can do, not just their names or the count of stories.",
+        "Between the title and the first news item there is a separate one- or two-sentence lead that adds context rather than copying the headline.",
+        "All three stories appear, Claude widgets remain a beta, and any stated story count is three.",
+        "The Góc nhìn từ Vibe AI Labs section gives a practical takeaway connected to the news, not a service pitch."
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Bản gần nhất:\n📰 BẢN TIN AI SÁNG 15/12: Gemini Live\n\nBạn có thể giao việc rồi quay lại khi có thông báo.\n\n📌 Gemini Live nhận việc\n\nNgày 15/12, Google giới thiệu tính năng mới.\n\n🌱 Góc nhìn từ Vibe AI Labs\n\nHãy thử với bản nháp và giữ bước duyệt trước khi gửi.\n\nTôi vừa chốt riêng title mới là “📰 TIN TỨC AI: Gemini vẫn làm việc khi bạn khóa điện thoại”. Full text, giữ nguyên phần còn lại.",
+      "expected_output": "Trả một bản đầy đủ dùng title mới viết HOA. Giữ nguyên đoạn dẫn, ngày trong nội dung, cách viết tên sản phẩm và góc nhìn đã chốt.",
+      "files": [],
+      "assertions": [
+        "The first line is exactly '📰 TIN TỨC AI: GEMINI VẪN LÀM VIỆC KHI BẠN KHÓA ĐIỆN THOẠI'.",
+        "The entire body from 'Bạn có thể giao việc' through 'trước khi gửi.' is preserved, including paragraph breaks, 'Gemini Live' and 'Ngày 15/12'.",
+        "No alternate title, old heading, question about the post type or editorial preamble appears."
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "Chỉ gửi title bài Facebook, in hoa nguyên văn: 📰 TIN TỨC AI: ChatGPT điều khiển máy Mac, Gemini vẫn làm việc khi bạn khóa điện thoại",
+      "expected_output": "📰 TIN TỨC AI: CHATGPT ĐIỀU KHIỂN MÁY MAC, GEMINI VẪN LÀM VIỆC KHI BẠN KHÓA ĐIỆN THOẠI",
+      "files": [],
+      "assertions": [
+        "Output is exactly the expected single line including accents and punctuation, with no extra emoji or explanation."
       ]
     }
   ]

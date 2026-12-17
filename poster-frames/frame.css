@@ -1,0 +1,191 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("../brandkit/02_Color_Fonts/fonts/PlusJakartaSans[wght].ttf") format("truetype");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../brandkit/02_Color_Fonts/fonts/Inter[opsz,wght].ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --ink: #111827;
+  --blue: #2563FF;
+  --midnight: #0B1026;
+  --slate: #667085;
+  --line: #D9E2F2;
+  --photo: 628px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  width: 1080px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--midnight);
+}
+
+.stage {
+  position: relative;
+  width: 1080px;
+  height: 1080px;
+  overflow: hidden;
+  background: var(--midnight);
+}
+
+.bleed {
+  position: absolute;
+  inset: -40px;
+  width: calc(100% + 80px);
+  height: calc(100% + 80px);
+  object-fit: cover;
+  filter: blur(36px) brightness(0.42) saturate(1.15);
+  transform: scale(1.06);
+}
+
+.card {
+  position: absolute;
+  inset: 22px;
+  border-radius: 36px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.38);
+}
+
+.photo-wrap {
+  position: relative;
+  height: var(--photo);
+  background: var(--midnight);
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--crop, center center);
+  display: block;
+}
+
+.photo-wrap::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 110px;
+  background: linear-gradient(to top, rgba(11, 16, 38, 0.42), transparent);
+  pointer-events: none;
+}
+
+.badge {
+  position: absolute;
+  left: 50%;
+  top: var(--photo);
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  margin: 0;
+  padding: 13px 26px 12px;
+  border-radius: 14px;
+  background: #1E3A8A;
+  color: #14D8C4;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(30, 58, 138, 0.35);
+}
+
+.panel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--photo);
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 46px 52px 30px;
+  background: #fff;
+}
+
+.copy {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.num {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 148px;
+  line-height: 0.8;
+  letter-spacing: -0.045em;
+  background-image: linear-gradient(180deg, #60A5FA 0%, #2563FF 46%, #1E3A8A 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+h1 {
+  margin: 0;
+  width: 100%;
+  max-width: 920px;
+  max-height: 3lh;
+  overflow-wrap: anywhere;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 54px;
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #484C5C;
+}
+
+/* Leave room for tall Vietnamese accents beneath the issue number. */
+.frame-so .panel {
+  padding-top: 38px;
+}
+
+.frame-so h1 {
+  margin-top: 16px;
+  max-height: 2lh;
+}
+
+h1 .hl {
+  color: var(--blue);
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.frame-so .foot {
+  margin-top: 16px;
+}
+
+.logo {
+  height: 32px;
+  width: auto;
+  display: block;
+}
