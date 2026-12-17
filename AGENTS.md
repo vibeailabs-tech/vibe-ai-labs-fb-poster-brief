@@ -12,7 +12,7 @@ Chuỗi nội dung: `fb-writing` (bài Facebook) → `poster-layout` (bố cục
 - `brandkit` ở gốc là symlink tới `3. brief-design/brandkit/`.
 - Công cụ sửa file không ghi qua symlink: khi sửa skill hoặc brandkit, dùng đường dẫn gốc ở trên. Tìm kiếm đệ quy từ gốc cũng bỏ qua symlink, nên hãy tìm thẳng trong `brandkit/`.
 - Kết quả mỗi lần chạy chuỗi nằm trong `outputs/<ngày>-<tên-ngắn>/`.
-- `4. poster-frames/` là skill `tin-frame`: đổ ảnh và tiêu đề vào khung tin vuông. Gọi skill, đưa title và ảnh. Không áp giới hạn 8 từ của poster thiết kế. Devin nhận skill này qua symlink `.cursor/skills/tin-frame` (nằm trong `.gitignore`, chỉ có ở máy); đổi tên thư mục thì phải sửa lại symlink.
+- `4. poster-frames/` là skill `tin-frame`: đổ ảnh và tiêu đề vào khung tin vuông. Gọi skill, đưa title và ảnh. Không áp giới hạn 8 từ của poster thiết kế. Devin nhận skill này qua symlink `.cursor/skills/tin-frame`; đổi tên thư mục thì phải sửa lại symlink. Phần còn lại của `.cursor/` nằm trong `.gitignore`.
 
 ## Quy tắc chung
 
