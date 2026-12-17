@@ -16,6 +16,7 @@ fb-writing  →  poster-layout  →  design-brief
 | `poster-layout` | Từ một bài viết, phác họa bằng chữ những dòng sẽ nằm trên poster (một khung, dòng lớn nhất được đánh dấu). | `2. poster-layout/.devin/skills/poster-layout/` |
 | `design-brief` | Đọc brandkit và viết design brief sẵn sàng cho designer; khi nhận bố cục đã duyệt thì giữ nguyên chữ và chỉ thêm lớp thiết kế, ghép với template của kit. | `3. brief-design/skill/` |
 | `post-to-brief` | Điều phối cả ba bước, dừng chờ duyệt sau bài viết và sau bố cục, lưu kết quả vào `outputs/`. | `.devin/skills/post-to-brief/` |
+| `tin-frame` | Đổ một ảnh và một tiêu đề vào khung tin vuông có sẵn rồi xuất PNG. Nằm ngoài chuỗi trên; cách chạy xem `4. poster-frames/README.md`. | `4. poster-frames/` |
 
 ## Cấu trúc thư mục
 
@@ -31,6 +32,7 @@ fb-writing  →  poster-layout  →  design-brief
 ├── 3. brief-design/
 │   ├── skill/              SKILL.md, scripts/pdf_text.swift
 │   └── brandkit/           Design Team Kit (poster) v1.0
+├── 4. poster-frames/       skill tin-frame: khung tin vuông, scripts/render.py, xuat.sh
 ├── brandkit → 3. brief-design/brandkit                                    (symlink)
 ├── outputs/                kết quả mỗi lần chạy: outputs/<ngày>-<tên-ngắn>/
 └── AGENTS.md               quy tắc cho agent làm việc trong workspace

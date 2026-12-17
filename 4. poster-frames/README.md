@@ -16,7 +16,7 @@ Mẫu tham khảo là thẻ tin của Advertising Vietnam. Nhãn, màu nhấn v�
 ## Chạy
 
 ```bash
-python3 poster-frames/scripts/render.py \
+python3 "4. poster-frames/scripts/render.py" \
   --title "Dòng một|Dòng hai" \
   --image "/đường/dẫn/ảnh.jpg" \
   --dir "outputs/YYYY-MM-DD-ten-ngan"
@@ -39,7 +39,7 @@ Khung đánh số sửa thêm số trong `<p class="num">`.
 ## Xuất
 
 ```bash
-bash poster-frames/xuat.sh
+bash "4. poster-frames/xuat.sh"
 ```
 
-Ảnh PNG 2160 × 2160 nằm trong `poster-frames/xuat/`.
+Ảnh PNG 2160 × 2160 nằm trong `4. poster-frames/xuat/`.

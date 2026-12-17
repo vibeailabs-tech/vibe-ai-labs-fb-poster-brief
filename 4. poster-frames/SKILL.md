@@ -43,7 +43,7 @@ Theo mẫu ChatGPT trên Mac và Gemini: Plus Jakarta Sans 800, **54px** trên k
 Chạy từ gốc repo:
 
 ```bash
-python3 poster-frames/scripts/render.py \
+python3 "4. poster-frames/scripts/render.py" \
   --title "Dòng một|Dòng hai" \
   --image "/đường/dẫn/ảnh.jpg" \
   --dir "outputs/YYYY-MM-DD-ten-ngan"
@@ -59,7 +59,7 @@ Script ghi:
 
 Ngày là ngày chạy. Tên ngắn là vài từ của tiêu đề, không dấu.
 
-Ảnh phải là file họ đưa. Không dùng `poster-frames/mau/nen.svg`. Không sửa `tin.html` hay `tin-so.html`.
+Ảnh phải là file họ đưa. Không dùng `4. poster-frames/mau/nen.svg`. Không sửa `tin.html` hay `tin-so.html`.
 
 ## Trả lời
 
